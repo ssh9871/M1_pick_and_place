@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+video_review_output/
+*.csv
+!video_failure_notes.csv
+!video_success_windows.csv
+!video_posture_labels.csv
+*.json
+*.png
+*.jpg
+*.ckpt

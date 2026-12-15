@@ -1,0 +1,48 @@
+episode_key,first_visible_stage,last_held_frame,first_separated_frame,note
+real:1,placement,332,336,bottle falls onto side after separation
+real:3,placement,366,370,bottle tips and rolls after separation
+real:4,placement,283,285,bottle lies on side after release
+real:5,placement,316,320,bottle lies on side after release
+real:6,placement,256,260,bottle lies on side after release
+real:7,placement,276,280,bottle tilts on descent and lies on side
+real:8,placement,358,362,bottle lies on side after release
+real:10,placement,324,328,bottle tilts on descent and lies on side
+real:11,placement,297,301,bottle tips during release
+real:12,placement,266,268,bottle lies on side after release
+real:13,placement,319,323,bottle rolls and falls after release
+real:15,placement,203,207,bottle falls onto side
+real:18,placement,234,238,bottle tips while settling
+real:19,placement,274,278,bottle rolls and falls after release
+real:21,placement,322,326,bottle ends leaning against tray wall
+real:25,placement,274,278,bottle tips after release
+real:28,placement,243,247,bottle falls onto side
+real:35,placement,285,289,bottle tips and rotates after release
+real:44,placement,226,230,bottle tips after release
+real:45,placement,263,269,bottle ends leaning against tray wall
+real:48,placement,282,286,bottle tips after release
+sim:11,placement,229,231,late release over tray after earlier gripper cycle by source position
+sim:13,placement,134,136,object rotates while falling inside tray
+sim:14,placement,137,139,object rotates in descent near tray rim
+sim:16,placement,148,150,object rotates on descent into tray
+sim:17,placement,148,150,object rotates on descent into tray
+sim:18,placement,163,165,object rotates on descent into tray
+sim:19,placement,145,147,object moves away from hand above tray
+sim:22,placement,166,168,object separates above tray
+sim:23,placement,175,177,object rotates on descent into tray
+sim:25,placement,132,134,object moves away from open hand over tray
+sim:26,placement,130,132,object rotates as it separates above tray
+sim:29,placement,119,121,object rotates on descent into tray
+sim:34,placement,123,125,object rotates on descent into tray
+sim:35,placement,124,126,object rotates on descent into tray
+sim:37,placement,126,128,object rotates on descent into tray
+sim:38,placement,130,132,object rotates on descent into tray
+sim:40,placement,122,124,object rotates on descent into tray
+sim:41,placement,120,122,object moves down away from hand over tray
+sim:42,placement,120,122,object descends near right rim of tray
+sim:45,placement,123,125,object falls away from fingers at tray
+sim:46,placement,118,120,object rotates on descent into tray
+sim:47,uncertain_earlier_disturbance,159,163,tray visibly shifts before lift; link to final outcome uncertain
+sim:50,placement,117,119,object rotates on descent into tray
+sim:51,carry_to_placement,132,134,object detaches by right rim before reaching above tray interior
+sim:53,placement,134,136,object rotates on descent into tray
+sim:55,placement,195,197,object detaches near left rim and falls into tray
