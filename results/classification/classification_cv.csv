@@ -1,0 +1,2 @@
+pca_components,cumulative_explained_variance_ratio,n,accuracy,balanced_accuracy,fail_as_fail,fail_as_success,success_as_fail,success_as_success,errors,accuracy_sd,balanced_accuracy_sd,model,C,gamma
+8,0.8059954246000274,72.0,0.6083333333333334,0.6054179566563468,25.0,13.0,15.2,18.8,28.2,0.016197088596792492,0.01642180676207537,rbf_svm,10,0.01

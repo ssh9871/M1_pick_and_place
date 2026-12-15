@@ -1,0 +1,20 @@
+﻿episode_key,domain,cluster_name_ko,review_window_relative_to_log_anchor_s,lift_visible_in_sampled_frames,clear_drop_or_release_seen_in_sampled_frames,visible_regrasp_or_clear_slip_in_reviewed_frames,visual_grasp_rating
+real:2,real,파지 구간 손목 변화가 큰 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:8,real,파지 구간 손목 변화가 작은 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:9,real,파지 구간 손목 변화가 큰 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:13,real,파지 구간 손목 변화가 큰 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:21,real,파지 구간 손목 변화가 작은 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:29,real,파지 구간 손목 변화가 작은 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:39,real,파지 구간 손목 변화가 큰 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:40,real,파지 구간 손목 변화가 작은 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:42,real,파지 구간 손목 변화가 큰 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+real:45,real,파지 구간 손목 변화가 큰 유형,-1.70 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:12,sim,파지 구간 손목 변화가 작은 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:19,sim,파지 구간 손목 변화가 큰 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:22,sim,파지 구간 손목 변화가 작은 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:26,sim,파지 구간 손목 변화가 큰 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:27,sim,파지 구간 손목 변화가 작은 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:31,sim,파지 구간 손목 변화가 큰 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:33,sim,파지 구간 손목 변화가 작은 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:37,sim,파지 구간 손목 변화가 작은 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive
+sim:45,sim,파지 구간 손목 변화가 큰 유형,-4.20 to +1.50; lift view checked through +1.78,True,False,none_confirmed,lift_and_hold_visible_fine_motion_inconclusive

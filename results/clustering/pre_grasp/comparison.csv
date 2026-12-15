@@ -1,0 +1,15 @@
+features,scaling,cv_fit_mixed_balanced,cv_validation_mixed,cv_refit_ari_median,method,test_clusters,test_min_cluster,test_source_tv,test_both_sources_each_cluster,dev_higher_success_cluster,test_real_success_gap,test_sim_success_gap
+relative_wrist_pose,pooled_z,15,14,0.6901527966806809,relative_wrist_pose/pooled_z,2,9,0.15555555555555556,True,0,-0.16666666666666663,0.35
+relative_wrist_pose,pooled_quantile,15,14,0.5149498366454186,relative_wrist_pose/pooled_quantile,2,7,0.1444444444444444,True,1,-0.09523809523809523,-0.09999999999999998
+pre_grasp_braking,pooled_quantile,13,15,0.7871475099058189,pre_grasp_braking/pooled_quantile,2,7,0.1444444444444444,True,0,0.380952380952381,-0.55
+pre_grasp_braking,pooled_z,12,14,0.4366514507376134,pre_grasp_braking/pooled_z,2,8,0.0444444444444444,True,1,0.6666666666666667,-0.35
+braking_and_adjustment,pooled_z,10,13,0.837972813564554,braking_and_adjustment/pooled_z,2,7,0.06666666666666668,True,1,0.5833333333333334,-0.3333333333333333
+braking_and_adjustment,pooled_quantile,5,15,0.8903226874251762,braking_and_adjustment/pooled_quantile,2,9,0.15555555555555556,True,1,0.6666666666666667,-0.55
+wrist_adjustment,pooled_quantile,0,8,0.7866747836161992,wrist_adjustment/pooled_quantile,2,9,0.6888888888888889,True,1,0.5,-0.625
+wrist_adjustment,pooled_z,0,4,0.18851742881547062,wrist_adjustment/pooled_z,2,6,0.6,False,1,0.25,
+absolute_wrist_pose,pooled_quantile,0,1,0.6439963217422501,absolute_wrist_pose/pooled_quantile,2,9,0.9,False,0,0.4444444444444444,
+absolute_arm_pose,pooled_z,0,0,1.0,absolute_arm_pose/pooled_z,2,9,1.0,False,0,,
+absolute_arm_pose,pooled_quantile,0,0,1.0,absolute_arm_pose/pooled_quantile,2,9,1.0,False,0,,
+absolute_wrist_pose,pooled_z,0,0,1.0,absolute_wrist_pose/pooled_z,2,9,1.0,False,0,,
+hand_closing,pooled_z,0,0,1.0,hand_closing/pooled_z,2,9,1.0,False,0,,
+hand_closing,pooled_quantile,0,0,1.0,hand_closing/pooled_quantile,2,6,0.6,False,1,-0.25,

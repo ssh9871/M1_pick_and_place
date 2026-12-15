@@ -1,0 +1,20 @@
+﻿episode_key,grasp_wrist_change,domain,label,release_braking_type,observed_end_state,video_observation
+real:2,larger,real,success,more_braking,상자 안 직립,분리 직후 좌우로 흔들렸다가 상자 안에서 직립 정착.
+real:8,smaller,real,fail,more_braking,상자 안에서 전도,낙하와 착지 뒤 크게 기울면서 상자 안에서 옆으로 누움.
+real:9,larger,real,success,more_braking,상자 안 직립,분리 뒤 상자 안에서 직립 유지.
+real:13,larger,real,fail,less_braking,상자 안에서 전도,분리 뒤 한동안 흔들리다 약 11.60초에 옆으로 누움.
+real:21,smaller,real,fail,less_braking,상자 안 벽에 기대어 정지,분리 뒤 흔들렸고 상자 왼쪽 벽에 기댄 상태로 남음.
+real:29,smaller,real,success,more_braking,상자 안 직립,손이 떠난 뒤에도 상자 안에서 직립 유지.
+real:39,larger,real,success,more_braking,상자 안 직립,분리 뒤 약간 흔들렸지만 상자 안에서 직립 정착.
+real:40,smaller,real,success,more_braking,상자 안 직립,분리 직후 흔들림이 보였고 이후 상자 안에서 직립 정착.
+real:42,larger,real,success,more_braking,상자 안 직립,분리 뒤 상자 안에 직립한 채 유지.
+real:45,larger,real,fail,less_braking,상자 안 벽에 기대어 정지,분리 뒤 상자 왼쪽 벽 쪽으로 기울어진 채 정지.
+sim:12,smaller,sim,success,more_braking,상자 안 정지,빨간 물체의 보이는 면이 낙하 중 바뀌고 착지 뒤 흔들림이 멎음.
+sim:19,larger,sim,fail,less_braking,"상자 안 정지, 하단 일부 가림",빨간 물체가 낙하하면서 기울고 상자 안쪽 하단에서 정착.
+sim:22,smaller,sim,fail,more_braking,"상자 안 정지, 하단 일부 가림",빨간 물체가 분리 뒤 들어오면서 보이는 면과 방향이 변함.
+sim:26,larger,sim,fail,more_braking,"상자 안 이동, 하단 가림",초록 물체가 손을 떠나며 보이는 면이 크게 바뀜. 최종 접촉면은 일부 가려짐.
+sim:27,smaller,sim,success,less_braking,"상자 안 이동, 하단 가림",초록 물체가 떨어지면서 보이는 면이 바뀜. 최종 접촉면의 일부가 화면 아래에 가림.
+sim:31,larger,sim,success,more_braking,"상자 안 정지, 하단 일부 가림",초록 물체가 상자 안으로 내려오고 이후 화면에서 같은 위치에 머묾.
+sim:33,smaller,sim,success,more_braking,상자 안 정지,초록 물체가 낙하할 때 모서리 방향이 변하고 상자 안에서 정지.
+sim:37,smaller,sim,fail,more_braking,"상자 안 정지, 하단 일부 가림",초록 물체가 손을 떠나면서 모서리가 돌아가고 낙하 중 기울어짐.
+sim:45,larger,sim,fail,more_braking,"상자 안 이동, 하단 가림",초록 물체가 초기 낙하 중 돌아간 뒤 상자 하단으로 이동해 접촉면 일부가 가려짐.

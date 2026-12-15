@@ -1,0 +1,9 @@
+domain,middle_type,episodes,full_carry_grip_sd,trimmed_carry_grip_sd,split
+real,higher_relative_speed,29,0.017100593516668715,0.0074467057310825275,development
+real,lower_relative_speed,9,0.01632627535516691,0.008642206196268045,development
+sim,higher_relative_speed,27,0.04797228665412296,0.006109838162176019,development
+sim,lower_relative_speed,7,0.052398735496233105,0.032409946176310295,development
+real,higher_relative_speed,6,0.013374548377410185,0.0076015014663396736,test
+real,lower_relative_speed,4,0.014601694622435556,0.00594974572016451,test
+sim,higher_relative_speed,7,0.04448587727412009,0.005260031692187882,test
+sim,lower_relative_speed,2,0.04630200723382526,0.021396202490674112,test

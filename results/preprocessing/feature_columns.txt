@@ -1,0 +1,207 @@
+features.csv and test_features.csv share these 204 columns.
+Number  Column  Model usage
+
+  1  episode_key
+  2  episode_index
+  3  label  [tree target]
+  4  domain
+  5  source
+  6  active_side
+  7  estimated_grasp_frame
+  8  estimated_release_frame
+  9  duration_seconds
+ 10  grasp_time_fraction
+ 11  release_time_fraction
+ 12  before_grasp_sh_p_range
+ 13  before_grasp_sh_r_range
+ 14  before_grasp_sh_y_range
+ 15  before_grasp_el_p_range
+ 16  before_grasp_wr_p_range
+ 17  before_grasp_wr_r_range
+ 18  before_grasp_wr_y_range
+ 19  before_grasp_sh_p_std
+ 20  before_grasp_sh_r_std
+ 21  before_grasp_sh_y_std
+ 22  before_grasp_el_p_std
+ 23  before_grasp_wr_p_std
+ 24  before_grasp_wr_r_std
+ 25  before_grasp_wr_y_std
+ 26  before_grasp_sh_p_mean_abs_speed
+ 27  before_grasp_sh_r_mean_abs_speed
+ 28  before_grasp_sh_y_mean_abs_speed
+ 29  before_grasp_el_p_mean_abs_speed
+ 30  before_grasp_wr_p_mean_abs_speed
+ 31  before_grasp_wr_r_mean_abs_speed
+ 32  before_grasp_wr_y_mean_abs_speed
+ 33  before_grasp_sh_p_p95_abs_speed
+ 34  before_grasp_sh_r_p95_abs_speed
+ 35  before_grasp_sh_y_p95_abs_speed
+ 36  before_grasp_el_p_p95_abs_speed
+ 37  before_grasp_wr_p_p95_abs_speed
+ 38  before_grasp_wr_r_p95_abs_speed
+ 39  before_grasp_wr_y_p95_abs_speed
+ 40  before_grasp_grip_mean
+ 41  before_grasp_grip_std
+ 42  before_grasp_seconds
+ 43  carry_sh_p_range
+ 44  carry_sh_r_range
+ 45  carry_sh_y_range
+ 46  carry_el_p_range
+ 47  carry_wr_p_range
+ 48  carry_wr_r_range
+ 49  carry_wr_y_range
+ 50  carry_sh_p_std
+ 51  carry_sh_r_std
+ 52  carry_sh_y_std
+ 53  carry_el_p_std
+ 54  carry_wr_p_std
+ 55  carry_wr_r_std
+ 56  carry_wr_y_std
+ 57  carry_sh_p_mean_abs_speed
+ 58  carry_sh_r_mean_abs_speed
+ 59  carry_sh_y_mean_abs_speed
+ 60  carry_el_p_mean_abs_speed
+ 61  carry_wr_p_mean_abs_speed
+ 62  carry_wr_r_mean_abs_speed
+ 63  carry_wr_y_mean_abs_speed
+ 64  carry_sh_p_p95_abs_speed
+ 65  carry_sh_r_p95_abs_speed
+ 66  carry_sh_y_p95_abs_speed
+ 67  carry_el_p_p95_abs_speed
+ 68  carry_wr_p_p95_abs_speed
+ 69  carry_wr_r_p95_abs_speed
+ 70  carry_wr_y_p95_abs_speed
+ 71  carry_grip_mean
+ 72  carry_grip_std
+ 73  carry_seconds
+ 74  after_release_sh_p_range
+ 75  after_release_sh_r_range
+ 76  after_release_sh_y_range
+ 77  after_release_el_p_range
+ 78  after_release_wr_p_range
+ 79  after_release_wr_r_range
+ 80  after_release_wr_y_range
+ 81  after_release_sh_p_std
+ 82  after_release_sh_r_std
+ 83  after_release_sh_y_std
+ 84  after_release_el_p_std
+ 85  after_release_wr_p_std
+ 86  after_release_wr_r_std
+ 87  after_release_wr_y_std
+ 88  after_release_sh_p_mean_abs_speed
+ 89  after_release_sh_r_mean_abs_speed
+ 90  after_release_sh_y_mean_abs_speed
+ 91  after_release_el_p_mean_abs_speed
+ 92  after_release_wr_p_mean_abs_speed
+ 93  after_release_wr_r_mean_abs_speed
+ 94  after_release_wr_y_mean_abs_speed
+ 95  after_release_sh_p_p95_abs_speed
+ 96  after_release_sh_r_p95_abs_speed
+ 97  after_release_sh_y_p95_abs_speed
+ 98  after_release_el_p_p95_abs_speed
+ 99  after_release_wr_p_p95_abs_speed
+100  after_release_wr_r_p95_abs_speed
+101  after_release_wr_y_p95_abs_speed
+102  after_release_grip_mean
+103  after_release_grip_std
+104  after_release_seconds
+105  release_position_sh_p
+106  release_position_sh_r
+107  release_position_sh_y
+108  release_position_el_p
+109  release_position_wr_p
+110  release_position_wr_r
+111  release_position_wr_y
+112  release_velocity_sh_p
+113  release_velocity_sh_r
+114  release_velocity_sh_y
+115  release_velocity_el_p
+116  release_velocity_wr_p
+117  release_velocity_wr_r
+118  release_velocity_wr_y
+119  mean_abs_acceleration_sh_p
+120  mean_abs_acceleration_sh_r
+121  mean_abs_acceleration_sh_y
+122  mean_abs_acceleration_el_p
+123  mean_abs_acceleration_wr_p
+124  mean_abs_acceleration_wr_r
+125  mean_abs_acceleration_wr_y
+126  release_wrist_speed_ratio
+127  release_grip_opening_rate
+128  post_release_arm_speed_ratio
+129  release_wrist_motion_share  [Ward input]
+130  release_arm_motion_share  [Ward input]
+131  pre_release_wrist_tilt_speed_ratio  [Ward input]
+132  pre_release_opening_share  [Ward input]
+133  elapsed_early_arm  [tree input]
+134  elapsed_early_wrist  [tree input]
+135  elapsed_middle_arm  [tree input]
+136  elapsed_middle_wrist  [tree input, tree split]
+137  elapsed_late_arm  [tree input]
+138  elapsed_late_wrist  [tree input]
+139  motion_early_arm  [tree input, tree split]
+140  motion_early_wrist  [tree input, tree split]
+141  motion_middle_arm  [tree input]
+142  motion_middle_wrist  [tree input]
+143  motion_late_arm  [tree input]
+144  motion_late_wrist  [tree input]
+145  release_opening_speed
+146  carry_grip_variation
+147  carry_motion_fraction
+148  release_arm_speed
+149  release_arm_relative_speed
+150  release_arm_acceleration
+151  release_arm_braking
+152  release_arm_opening_overlap
+153  recovery_arm_motion_share
+154  recovery_arm_relative_speed
+155  release_shoulder_speed
+156  release_shoulder_relative_speed
+157  release_shoulder_acceleration
+158  release_shoulder_braking
+159  release_shoulder_opening_overlap
+160  recovery_shoulder_motion_share
+161  recovery_shoulder_relative_speed
+162  release_elbow_speed
+163  release_elbow_relative_speed
+164  release_elbow_acceleration
+165  release_elbow_braking
+166  release_elbow_opening_overlap
+167  recovery_elbow_motion_share
+168  recovery_elbow_relative_speed
+169  release_wrist_speed
+170  release_wrist_relative_speed
+171  release_wrist_acceleration
+172  release_wrist_braking
+173  release_wrist_opening_overlap
+174  recovery_wrist_motion_share
+175  recovery_wrist_relative_speed
+176  release_tilt_speed
+177  release_tilt_relative_speed
+178  release_tilt_acceleration
+179  release_tilt_braking
+180  release_tilt_opening_overlap
+181  recovery_tilt_motion_share
+182  recovery_tilt_relative_speed
+183  release_sh_p_grasp_displacement
+184  release_sh_p_absolute_speed
+185  release_sh_r_grasp_displacement
+186  release_sh_r_absolute_speed
+187  release_sh_y_grasp_displacement
+188  release_sh_y_absolute_speed
+189  release_el_p_grasp_displacement
+190  release_el_p_absolute_speed
+191  release_wr_p_grasp_displacement
+192  release_wr_p_absolute_speed
+193  release_wr_r_grasp_displacement
+194  release_wr_r_absolute_speed
+195  release_wr_y_grasp_displacement
+196  release_wr_y_absolute_speed
+197  arm_travel_ratio
+198  motion_seconds
+199  idle_fraction
+200  grip_span
+201  opening_strength
+202  placement_time
+203  opening_episodes
+204  motion_start_seconds

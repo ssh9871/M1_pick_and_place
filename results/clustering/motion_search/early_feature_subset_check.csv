@@ -1,0 +1,23 @@
+features,scaling,cv_mixed_balanced,cv_valid_mixed,cv_valid_source_tv,refit_median_ari,test_tv,test_mixed_both,test_counts
+elapsed_early_arm motion_early_arm motion_early_wrist,pooled_quantile,13,14,0.1706349206349206,0.029635799695312413,0.15555555555555556,True,"[[6, 4], [4, 5]]"
+elapsed_early_arm motion_early_arm,pooled_z,12,8,0.19563492063492063,1.0,0.2222222222222222,False,"[[10, 0], [7, 2]]"
+elapsed_early_arm elapsed_early_wrist motion_early_arm motion_early_wrist,pooled_quantile,11,14,0.19880952380952385,0.7138917598924418,0.18888888888888888,True,"[[7, 3], [8, 1]]"
+elapsed_early_arm elapsed_early_wrist motion_early_arm,pooled_quantile,9,13,0.175,0.9722127288963365,0.0777777777777778,True,"[[7, 3], [7, 2]]"
+elapsed_early_arm elapsed_early_wrist motion_early_arm,pooled_z,9,9,0.18650793650793646,0.5229558773210617,0.0,False,"[[10], [9]]"
+elapsed_early_arm motion_early_arm,pooled_quantile,9,11,0.2472222222222222,-0.004275165176836378,0.2222222222222222,False,"[[10, 0], [7, 2]]"
+elapsed_early_arm motion_early_arm motion_early_wrist,pooled_z,8,9,0.1261904761904762,0.5323948924430268,,,
+elapsed_early_wrist motion_early_arm,pooled_quantile,8,7,0.29960317460317465,0.5112084949245623,,,
+elapsed_early_wrist motion_early_arm motion_early_wrist,pooled_quantile,8,13,0.2305555555555555,0.3998898010909692,,,
+elapsed_early_arm elapsed_early_wrist,pooled_quantile,8,13,0.31150793650793657,0.1727807795408518,,,
+elapsed_early_wrist motion_early_arm motion_early_wrist,pooled_z,7,14,0.18055555555555552,0.1467382710989218,,,
+motion_early_arm motion_early_wrist,pooled_quantile,7,9,0.23730158730158732,-0.10818854557667783,,,
+elapsed_early_arm motion_early_wrist,pooled_quantile,6,13,0.27341269841269844,0.34788315729916897,,,
+elapsed_early_wrist motion_early_arm,pooled_z,6,4,0.3869047619047619,0.07691480677225851,,,
+motion_early_arm motion_early_wrist,pooled_z,5,10,0.25357142857142856,0.42499035865792517,,,
+elapsed_early_arm elapsed_early_wrist motion_early_arm motion_early_wrist,pooled_z,5,13,0.203968253968254,-0.002171552660152009,,,
+elapsed_early_arm motion_early_wrist,pooled_z,5,13,0.225,-0.01714696609325737,,,
+elapsed_early_wrist motion_early_wrist,pooled_z,2,13,0.3035714285714286,0.944440158270051,,,
+elapsed_early_arm elapsed_early_wrist motion_early_wrist,pooled_z,1,15,0.305952380952381,0.9722127288963365,,,
+elapsed_early_wrist motion_early_wrist,pooled_quantile,1,13,0.32857142857142857,0.9722127288963365,,,
+elapsed_early_arm elapsed_early_wrist motion_early_wrist,pooled_quantile,1,13,0.319047619047619,0.9444254577926731,,,
+elapsed_early_arm elapsed_early_wrist,pooled_z,1,15,0.39365079365079364,-0.022576878162709226,,,

@@ -1,0 +1,3 @@
+method,train_source,test_n,test_clusters,mae,baseline_mae
+approach_braking_arm_wrist/pooled_quantile/spectral/2,real,43,2,12.648967996507423,13.740217067457246
+approach_braking_arm_wrist/pooled_quantile/spectral/2,sim,48,2,6.320508691925951,7.247099636578487
